@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Apex">
+  <rect width="128" height="128" rx="28" fill="#FFF7ED"/>
+  <g fill="none" stroke="#EA580C" stroke-width="3">
+    <ellipse cx="64" cy="66" rx="46" ry="38" transform="rotate(-14 64 66)" stroke-opacity=".3"/>
+    <ellipse cx="62" cy="63" rx="36" ry="29" transform="rotate(-8 62 63)" stroke-opacity=".5"/>
+    <ellipse cx="60" cy="60" rx="26" ry="20" transform="rotate(-18 60 60)" stroke-opacity=".75"/>
+    <ellipse cx="58" cy="57" rx="15" ry="11" transform="rotate(-10 58 57)"/>
+  </g>
+  <path d="M58 50 63.5 60H52.500Z" fill="#7C2D12" stroke="#7C2D12" stroke-width="2" stroke-linejoin="round"/>
+</svg>

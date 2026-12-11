@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Apex">
+  <defs>
+    <linearGradient id="apex02" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#apex02)"/>
+  <path d="M16 96C40 96 46 36 64 36S88 96 112 96Z" fill="#fff" fill-opacity=".16"/>
+  <path d="M64 50V96" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/>
+  <path d="M16 96C40 96 46 36 64 36S88 96 112 96" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="64" cy="36" r="8.5" fill="#FBBF24" stroke="#5B41E7" stroke-width="4"/>
+</svg>

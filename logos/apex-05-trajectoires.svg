@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Apex">
+  <rect width="128" height="128" rx="28" fill="#042F2E"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 98 24 90 36 72 44 80 56 52 64 44 70 60 84 66 90 84 104 88 114 98" stroke="#5EEAD4" stroke-opacity=".3" stroke-width="3"/>
+    <path d="M14 98 30 92 38 76 52 82 60 58 68 50 78 72 88 62 98 86 108 82 114 98" stroke="#5EEAD4" stroke-opacity=".3" stroke-width="3"/>
+    <path d="M14 98 26 80 34 88 46 62 54 70 64 30 74 58 82 50 94 78 102 70 114 98" stroke="#2DD4BF" stroke-width="6"/>
+  </g>
+  <circle cx="64" cy="30" r="7" fill="#FBBF24" stroke="#042F2E" stroke-width="3"/>
+</svg>

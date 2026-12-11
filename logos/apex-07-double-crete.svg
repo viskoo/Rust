@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Apex">
+  <defs>
+    <linearGradient id="apex07g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <clipPath id="apex07c">
+      <rect width="128" height="128" rx="28"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#apex07c)">
+    <rect width="128" height="128" fill="url(#apex07g)"/>
+    <circle cx="96" cy="36" r="9" fill="#FBBF24"/>
+    <path d="M56 128 92 62 132 128Z" fill="#A5B4FC"/>
+    <path d="M-4 128 52 40 110 128Z" fill="#F8FAFC"/>
+    <path d="M52 40 110 128H52Z" fill="#E0E7FF"/>
+  </g>
+</svg>

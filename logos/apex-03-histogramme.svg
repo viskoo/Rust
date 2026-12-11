@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Apex">
+  <rect width="128" height="128" rx="28" fill="#0B1020"/>
+  <rect x="17" y="84" width="10" height="16" rx="3" fill="#155E75"/>
+  <rect x="31" y="70" width="10" height="30" rx="3" fill="#0E7490"/>
+  <rect x="45" y="50" width="10" height="50" rx="3" fill="#06B6D4"/>
+  <rect x="59" y="26" width="10" height="74" rx="3" fill="#F8FAFC"/>
+  <rect x="73" y="50" width="10" height="50" rx="3" fill="#06B6D4"/>
+  <rect x="87" y="70" width="10" height="30" rx="3" fill="#0E7490"/>
+  <rect x="101" y="84" width="10" height="16" rx="3" fill="#155E75"/>
+  <path d="M17 108H111" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+</svg>

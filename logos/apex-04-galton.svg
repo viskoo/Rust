@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Apex">
+  <rect width="128" height="128" rx="28" fill="#EEF2FF"/>
+  <path d="M64 30 71 43 64 56 57 69 64 82 71 95" fill="none" stroke="#4F46E5" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#C7D2FE">
+    <circle cx="57" cy="43" r="4.5"/>
+    <circle cx="50" cy="56" r="4.5"/>
+    <circle cx="78" cy="56" r="4.5"/>
+    <circle cx="43" cy="69" r="4.5"/>
+    <circle cx="71" cy="69" r="4.5"/>
+    <circle cx="85" cy="69" r="4.5"/>
+    <circle cx="36" cy="82" r="4.5"/>
+    <circle cx="50" cy="82" r="4.5"/>
+    <circle cx="78" cy="82" r="4.5"/>
+    <circle cx="92" cy="82" r="4.5"/>
+    <circle cx="29" cy="95" r="4.5"/>
+    <circle cx="43" cy="95" r="4.5"/>
+    <circle cx="57" cy="95" r="4.5"/>
+    <circle cx="85" cy="95" r="4.5"/>
+    <circle cx="99" cy="95" r="4.5"/>
+  </g>
+  <g fill="#4F46E5">
+    <circle cx="71" cy="43" r="5"/>
+    <circle cx="64" cy="56" r="5"/>
+    <circle cx="57" cy="69" r="5"/>
+    <circle cx="64" cy="82" r="5"/>
+    <circle cx="71" cy="95" r="5"/>
+  </g>
+  <circle cx="64" cy="30" r="6.5" fill="#F59E0B"/>
+</svg>

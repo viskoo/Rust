@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Logo">
+  <defs>
+    <linearGradient id="lg11" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <clipPath id="lg11c">
+      <rect width="128" height="128" rx="28"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#lg11c)">
+    <rect width="128" height="128" fill="url(#lg11)"/>
+    <path d="M8 128 64 54 120 128Z" fill="#F8FAFC"/>
+    <path d="M64 54 120 128H64Z" fill="#DBEAFE"/>
+    <path d="M64 56V22" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M66 22 92 31 66 41Z" fill="#F97316"/>
+  </g>
+</svg>

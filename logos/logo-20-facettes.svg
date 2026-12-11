@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Logo">
+  <rect width="128" height="128" rx="28" fill="#1F0A1D"/>
+  <path d="M64 22 18 102 56 64Z" fill="#FBCFE8"/>
+  <path d="M18 102H72L56 64Z" fill="#F472B6"/>
+  <path d="M64 22 56 64 72 102Z" fill="#DB2777"/>
+  <path d="M64 22 72 102H110Z" fill="#9D174D"/>
+</svg>

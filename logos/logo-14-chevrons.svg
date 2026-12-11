@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Logo">
+  <rect width="128" height="128" rx="28" fill="#0B1020"/>
+  <g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 100 64 76 96 100" stroke="#3730A3"/>
+    <path d="M32 77 64 53 96 77" stroke="#6366F1"/>
+    <path d="M32 54 64 30 96 54" stroke="#22D3EE"/>
+  </g>
+</svg>

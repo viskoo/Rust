@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Logo">
+  <rect width="128" height="128" rx="28" fill="#FFFBEB"/>
+  <circle cx="64" cy="52" r="16" fill="#F59E0B"/>
+  <g stroke="#F59E0B" stroke-width="5" stroke-linecap="round">
+    <path d="M64 28V16"/>
+    <path d="M76 31.200 82 20.800"/>
+    <path d="M52 31.200 46 20.800"/>
+    <path d="M84.800 40 95.200 34"/>
+    <path d="M43.200 40 32.800 34"/>
+    <path d="M88 52H100"/>
+    <path d="M40 52H28"/>
+  </g>
+  <path d="M14 104 64 44 114 104Z" fill="#1C1917" stroke="#1C1917" stroke-width="5" stroke-linejoin="round"/>
+</svg>

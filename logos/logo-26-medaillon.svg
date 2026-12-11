@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Logo">
+  <defs>
+    <clipPath id="lg26c">
+      <circle cx="64" cy="64" r="46"/>
+    </clipPath>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#F8FAFC"/>
+  <circle cx="64" cy="64" r="46" fill="#0F172A"/>
+  <g clip-path="url(#lg26c)">
+    <circle cx="85" cy="37" r="6" fill="#F59E0B"/>
+    <path d="M8 118 52 50 66 72 80 54 122 118Z" fill="#F8FAFC"/>
+  </g>
+  <circle cx="64" cy="64" r="46" fill="none" stroke="#0F172A" stroke-width="6"/>
+</svg>
